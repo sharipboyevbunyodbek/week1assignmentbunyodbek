@@ -1,0 +1,5 @@
+print('My name is Bunyodbek')
+print('I am 19 years old')
+print('I really like watching horror films')
+print('I am crazy abou volleyball')
+print('I live in Uzbekistan')
